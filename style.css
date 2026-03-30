@@ -7,6 +7,12 @@ nav{
   margin:0px;
 }
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 .logo{
   font-size:28px;
   font-weight:600;
@@ -75,7 +81,7 @@ nav{
   top: 0;
   left: -100%;
   width: 260px;
-  height: 45vh;
+  height: 55vh;
   background: black;
   padding: 30px 20px;
   transition: 0.3s ease;
@@ -125,7 +131,9 @@ nav{
   display: inline-block;
   margin-top: 20px;
 }
-
+.resume-btn {
+  margin-top: 20px;
+}
 
 .container{
     display: grid;
@@ -135,6 +143,11 @@ nav{
     max-width:1000px;
     margin :0 auto;
     
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
 }
 
 .card{
@@ -166,6 +179,7 @@ body{
     backdrop-filter: blur(10px); 
     border-radius: 15px;
     margin:0px;
+     overflow-x: hidden;
 }
 .hero{
     display:flex;
@@ -331,7 +345,8 @@ background:#1f2937;
     border-radius:50%;
     object-fit:contain;   
     background-color:white;  
-    padding:5px;   
+    padding:5px;  
+    
 }
 @media (max-width:900px){
 
